@@ -601,11 +601,8 @@
   "sector": "Other",
   "h1b_filings": "4475",
   "avg_salary": "138568",
-  "source": {
-   "ats": "smartrecruiters",
-   "slug": "servicenow"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "CAPITAL ONE SERVICES LLC": {
@@ -1711,8 +1708,13 @@
   "sector": "Academic medicine & Research",
   "h1b_filings": "1730",
   "avg_salary": "80092",
-  "source": null,
-  "status": "not found",
+  "source": {
+   "ats": "workday",
+   "tenant": "stjude",
+   "wd": "wd1",
+   "site": "stjude"
+  },
+  "status": "found automatically",
   "careers_url": ""
  },
  "RANDSTAD DIGITAL LLC": {
@@ -1796,8 +1798,13 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "1691",
   "avg_salary": "129195",
-  "source": null,
-  "status": "your URL didn't respond - check it in sources_manual.csv",
+  "source": {
+   "ats": "workday",
+   "tenant": "amgen",
+   "wd": "wd1",
+   "site": "Careers"
+  },
+  "status": "found automatically (your URL didn't respond)",
   "careers_url": "https://amgen.wd1.myworkdayjobs.com/Careers"
  },
  "OATH HOLDINGS INC": {
@@ -2061,8 +2068,13 @@
   "sector": "CRO & Life-sci services",
   "h1b_filings": "1532",
   "avg_salary": "124693",
-  "source": null,
-  "status": "your URL didn't respond - check it in sources_manual.csv",
+  "source": {
+   "ats": "workday",
+   "tenant": "iqvia",
+   "wd": "wd1",
+   "site": "IQVIA"
+  },
+  "status": "from your list",
   "careers_url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA"
  },
  "THE UNIVERSITY OF ALABAMA AT BIRMINGHAM": {
@@ -2222,8 +2234,13 @@
   "sector": "MedTech & Devices",
   "h1b_filings": "1468",
   "avg_salary": "107454",
-  "source": null,
-  "status": "your URL didn't respond - check it in sources_manual.csv",
+  "source": {
+   "ats": "workday",
+   "tenant": "medtronic",
+   "wd": "wd1",
+   "site": "MedtronicCareers"
+  },
+  "status": "from your list",
   "careers_url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers"
  },
  "FEDEX CORPORATE SERVICES INC": {
@@ -4290,13 +4307,8 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "851",
   "avg_salary": "121109",
-  "source": {
-   "ats": "workday",
-   "tenant": "vrtx",
-   "wd": "wd501",
-   "site": "vertex_careers"
-  },
-  "status": "from your list",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers"
  },
  "TRIAD NATIONAL SECURITY LLC": {
@@ -4468,13 +4480,8 @@
   "sector": "Pharmacy & Distribution",
   "h1b_filings": "813",
   "avg_salary": "135612",
-  "source": {
-   "ats": "workday",
-   "tenant": "mckesson",
-   "wd": "wd3",
-   "site": "External_Careers"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "HEALTH CARE SERVICE CORPORATION": {
@@ -5030,13 +5037,8 @@
   "sector": "MedTech & Devices",
   "h1b_filings": "725",
   "avg_salary": "123311",
-  "source": {
-   "ats": "workday",
-   "tenant": "bdx",
-   "wd": "wd1",
-   "site": "EXTERNAL_CAREER_SITE_USA"
-  },
-  "status": "from your list",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA"
  },
  "TECHNUMEN INC": {
@@ -6218,13 +6220,8 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "603",
   "avg_salary": "129938",
-  "source": {
-   "ats": "workday",
-   "tenant": "novartis",
-   "wd": "wd3",
-   "site": "Novartis_Careers"
-  },
-  "status": "from your list",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers"
  },
  "NCR CORPORATION": {
@@ -6993,13 +6990,8 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "550",
   "avg_salary": "112490",
-  "source": {
-   "ats": "workday",
-   "tenant": "zoetis",
-   "wd": "wd5",
-   "site": "zoetis"
-  },
-  "status": "from your list",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://zoetis.wd5.myworkdayjobs.com/zoetis"
  },
  "CONFLUX SYSTEMS INC": {
@@ -7970,13 +7962,8 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "492",
   "avg_salary": "122935",
-  "source": {
-   "ats": "workday",
-   "tenant": "msd",
-   "wd": "wd5",
-   "site": "SearchJobs"
-  },
-  "status": "from your list",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://msd.wd5.myworkdayjobs.com/SearchJobs"
  },
  "NK TECHNOLABS LLC": {
@@ -9367,8 +9354,13 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "422",
   "avg_salary": "104652",
-  "source": null,
-  "status": "your URL didn't respond - check it in sources_manual.csv",
+  "source": {
+   "ats": "workday",
+   "tenant": "pfizer",
+   "wd": "wd1",
+   "site": "PfizerCareers"
+  },
+  "status": "from your list",
   "careers_url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers"
  },
  "I3 INFOTEK INC": {
@@ -9772,8 +9764,13 @@
   "sector": "MedTech & Devices",
   "h1b_filings": "408",
   "avg_salary": "118824",
-  "source": null,
-  "status": "not found",
+  "source": {
+   "ats": "workday",
+   "tenant": "stjude",
+   "wd": "wd1",
+   "site": "stjude"
+  },
+  "status": "found automatically",
   "careers_url": ""
  },
  "AUTOZONE INC": {
@@ -11167,13 +11164,8 @@
   "sector": "MedTech & Devices",
   "h1b_filings": "357",
   "avg_salary": "120857",
-  "source": {
-   "ats": "workday",
-   "tenant": "dexcom",
-   "wd": "wd1",
-   "site": "dexcom"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "MARVELOUS TECHNOLOGIES INC": {
