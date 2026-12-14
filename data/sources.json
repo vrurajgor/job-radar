@@ -601,8 +601,11 @@
   "sector": "Other",
   "h1b_filings": "4475",
   "avg_salary": "138568",
-  "source": null,
-  "status": "not found",
+  "source": {
+   "ats": "smartrecruiters",
+   "slug": "servicenow"
+  },
+  "status": "found automatically",
   "careers_url": ""
  },
  "CAPITAL ONE SERVICES LLC": {
@@ -1708,13 +1711,8 @@
   "sector": "Academic medicine & Research",
   "h1b_filings": "1730",
   "avg_salary": "80092",
-  "source": {
-   "ats": "workday",
-   "tenant": "stjude",
-   "wd": "wd1",
-   "site": "stjude"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "RANDSTAD DIGITAL LLC": {
@@ -1798,13 +1796,8 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "1691",
   "avg_salary": "129195",
-  "source": {
-   "ats": "workday",
-   "tenant": "amgen",
-   "wd": "wd1",
-   "site": "Careers"
-  },
-  "status": "found automatically (your URL didn't respond)",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://amgen.wd1.myworkdayjobs.com/Careers"
  },
  "OATH HOLDINGS INC": {
@@ -2072,9 +2065,9 @@
    "ats": "workday",
    "tenant": "iqvia",
    "wd": "wd1",
-   "site": "IQVIA"
+   "site": "iqvia"
   },
-  "status": "from your list",
+  "status": "found automatically (your URL didn't respond)",
   "careers_url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA"
  },
  "THE UNIVERSITY OF ALABAMA AT BIRMINGHAM": {
@@ -3177,8 +3170,13 @@
   "sector": "Payers & Pharmacy benefits",
   "h1b_filings": "1099",
   "avg_salary": "139411",
-  "source": null,
-  "status": "your URL didn't respond - check it in sources_manual.csv",
+  "source": {
+   "ats": "workday",
+   "tenant": "cigna",
+   "wd": "wd5",
+   "site": "cignacareers"
+  },
+  "status": "from your list",
   "careers_url": "https://cigna.wd5.myworkdayjobs.com/cignacareers"
  },
  "SPOTIFY USA INC": {
@@ -3188,11 +3186,8 @@
   "sector": "Other",
   "h1b_filings": "1094",
   "avg_salary": "186036",
-  "source": {
-   "ats": "lever",
-   "slug": "spotify"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "DEUTSCHE BANK SECURITIES INC": {
@@ -4307,8 +4302,13 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "851",
   "avg_salary": "121109",
-  "source": null,
-  "status": "your URL didn't respond - check it in sources_manual.csv",
+  "source": {
+   "ats": "workday",
+   "tenant": "vrtx",
+   "wd": "wd501",
+   "site": "vertex_careers"
+  },
+  "status": "from your list",
   "careers_url": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers"
  },
  "TRIAD NATIONAL SECURITY LLC": {
@@ -8083,8 +8083,13 @@
   "sector": "MedTech & Devices",
   "h1b_filings": "482",
   "avg_salary": "119771",
-  "source": null,
-  "status": "your URL didn't respond - check it in sources_manual.csv",
+  "source": {
+   "ats": "workday",
+   "tenant": "stryker",
+   "wd": "wd1",
+   "site": "StrykerCareers"
+  },
+  "status": "from your list",
   "careers_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers"
  },
  "METRIX IT SOLUTIONS INC": {
@@ -9255,8 +9260,13 @@
   "sector": "Hospitals & Health systems",
   "h1b_filings": "426",
   "avg_salary": "80118",
-  "source": null,
-  "status": "your URL didn't respond - check it in sources_manual.csv",
+  "source": {
+   "ats": "workday",
+   "tenant": "massgeneralbrigham",
+   "wd": "wd1",
+   "site": "MGBExternal"
+  },
+  "status": "from your list",
   "careers_url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal"
  },
  "BALYASNY ASSET MANAGEMENT LP": {
@@ -9354,13 +9364,8 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "422",
   "avg_salary": "104652",
-  "source": {
-   "ats": "workday",
-   "tenant": "pfizer",
-   "wd": "wd1",
-   "site": "PfizerCareers"
-  },
-  "status": "from your list",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers"
  },
  "I3 INFOTEK INC": {
@@ -9701,12 +9706,8 @@
   "sector": "Other",
   "h1b_filings": "410",
   "avg_salary": "143338",
-  "source": {
-   "ats": "greenhouse",
-   "slug": "cirruslogic",
-   "board_name": "Cirrus Logic"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "MEDIDATA SOLUTIONS INC": {
@@ -9764,13 +9765,8 @@
   "sector": "MedTech & Devices",
   "h1b_filings": "408",
   "avg_salary": "118824",
-  "source": {
-   "ats": "workday",
-   "tenant": "stjude",
-   "wd": "wd1",
-   "site": "stjude"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "AUTOZONE INC": {
@@ -15976,8 +15972,13 @@
   "sector": "Pharmacy & Distribution",
   "h1b_filings": "256",
   "avg_salary": "109140",
-  "source": null,
-  "status": "not found",
+  "source": {
+   "ats": "workday",
+   "tenant": "medline",
+   "wd": "wd5",
+   "site": "medline"
+  },
+  "status": "found automatically",
   "careers_url": ""
  },
  "JOBY AERO INC": {
