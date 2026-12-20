@@ -2061,13 +2061,8 @@
   "sector": "CRO & Life-sci services",
   "h1b_filings": "1532",
   "avg_salary": "124693",
-  "source": {
-   "ats": "workday",
-   "tenant": "iqvia",
-   "wd": "wd1",
-   "site": "iqvia"
-  },
-  "status": "found automatically (your URL didn't respond)",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA"
  },
  "THE UNIVERSITY OF ALABAMA AT BIRMINGHAM": {
@@ -2227,13 +2222,8 @@
   "sector": "MedTech & Devices",
   "h1b_filings": "1468",
   "avg_salary": "107454",
-  "source": {
-   "ats": "workday",
-   "tenant": "medtronic",
-   "wd": "wd1",
-   "site": "MedtronicCareers"
-  },
-  "status": "from your list",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers"
  },
  "FEDEX CORPORATE SERVICES INC": {
@@ -3170,13 +3160,8 @@
   "sector": "Payers & Pharmacy benefits",
   "h1b_filings": "1099",
   "avg_salary": "139411",
-  "source": {
-   "ats": "workday",
-   "tenant": "cigna",
-   "wd": "wd5",
-   "site": "cignacareers"
-  },
-  "status": "from your list",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://cigna.wd5.myworkdayjobs.com/cignacareers"
  },
  "SPOTIFY USA INC": {
@@ -4214,8 +4199,13 @@
   "sector": "Pharmacy & Distribution",
   "h1b_filings": "863",
   "avg_salary": "128553",
-  "source": null,
-  "status": "not found",
+  "source": {
+   "ats": "workday",
+   "tenant": "medline",
+   "wd": "wd5",
+   "site": "medline"
+  },
+  "status": "found automatically",
   "careers_url": ""
  },
  "SAP LABS LLC": {
@@ -6220,8 +6210,13 @@
   "sector": "Pharma & Biotech",
   "h1b_filings": "603",
   "avg_salary": "129938",
-  "source": null,
-  "status": "your URL didn't respond - check it in sources_manual.csv",
+  "source": {
+   "ats": "workday",
+   "tenant": "novartis",
+   "wd": "wd3",
+   "site": "Novartis_Careers"
+  },
+  "status": "from your list",
   "careers_url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers"
  },
  "NCR CORPORATION": {
@@ -9260,13 +9255,8 @@
   "sector": "Hospitals & Health systems",
   "h1b_filings": "426",
   "avg_salary": "80118",
-  "source": {
-   "ats": "workday",
-   "tenant": "massgeneralbrigham",
-   "wd": "wd1",
-   "site": "MGBExternal"
-  },
-  "status": "from your list",
+  "source": null,
+  "status": "your URL didn't respond - check it in sources_manual.csv",
   "careers_url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal"
  },
  "BALYASNY ASSET MANAGEMENT LP": {
@@ -9706,8 +9696,12 @@
   "sector": "Other",
   "h1b_filings": "410",
   "avg_salary": "143338",
-  "source": null,
-  "status": "not found",
+  "source": {
+   "ats": "greenhouse",
+   "slug": "cirruslogic",
+   "board_name": "Cirrus Logic"
+  },
+  "status": "found automatically",
   "careers_url": ""
  },
  "MEDIDATA SOLUTIONS INC": {
@@ -13694,12 +13688,8 @@
   "sector": "Other",
   "h1b_filings": "291",
   "avg_salary": "164761",
-  "source": {
-   "ats": "greenhouse",
-   "slug": "verkada",
-   "board_name": "Verkada"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "VIRAT SOLUTIONS INC": {
@@ -14181,12 +14171,8 @@
   "sector": "Other",
   "h1b_filings": "283",
   "avg_salary": "87237",
-  "source": {
-   "ats": "greenhouse",
-   "slug": "raven",
-   "board_name": "Raven"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "PRIVATE NATIONAL MORTGAGE ACCEPTANCE COMPANY LLC": {
@@ -14196,12 +14182,8 @@
   "sector": "Other",
   "h1b_filings": "283",
   "avg_salary": "113503",
-  "source": {
-   "ats": "greenhouse",
-   "slug": "private",
-   "board_name": "Private Entity"
-  },
-  "status": "found automatically",
+  "source": null,
+  "status": "not found",
   "careers_url": ""
  },
  "SULLIVAN & CROMWELL LLP": {
@@ -16612,8 +16594,13 @@
   "sector": "Hospitals & Health systems",
   "h1b_filings": "249",
   "avg_salary": "194053",
-  "source": null,
-  "status": "not found",
+  "source": {
+   "ats": "workday",
+   "tenant": "ochsner",
+   "wd": "wd1",
+   "site": "ochsner"
+  },
+  "status": "found automatically",
   "careers_url": ""
  },
  "AMERICLOUD SOLUTIONS INC": {
@@ -18495,8 +18482,13 @@
   "sector": "Payers & Pharmacy benefits",
   "h1b_filings": "226",
   "avg_salary": "113544",
-  "source": null,
-  "status": "not found",
+  "source": {
+   "ats": "workday",
+   "tenant": "caresource",
+   "wd": "wd1",
+   "site": "caresource"
+  },
+  "status": "found automatically",
   "careers_url": ""
  },
  "SANDISK TECHNOLOGIES INC": {
